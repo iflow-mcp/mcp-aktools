@@ -1,0 +1,12 @@
+[2025-11-19 15:02:18] [INFO] 开始处理项目: mcp-aktools
+[2025-11-19 15:02:18] [SUCCESS] Fork仓库成功: https://github.com/iflow-mcp/mcp-aktools
+[2025-11-19 15:02:18] [SUCCESS] 克隆到本地成功
+[2025-11-19 15:02:44] [SUCCESS] 项目分析完成: Python MCP项目
+[2025-11-19 15:02:44] [INFO] 项目类型: Python (uvx打包)
+[2025-11-19 15:02:45] [INFO] 入口点: mcp-aktools = mcp_aktools:main
+[2025-11-19 15:02:57] [SUCCESS] 配置文件修改完成: name改为iflow-mcp_mcp-aktools
+[2025-11-19 15:03:35] [SUCCESS] 项目构建成功
+[2025-11-19 15:03:35] [INFO] 生成文件: dist/iflow_mcp_mcp_aktools-0.1.13.tar.gz
+[2025-11-19 15:03:35] [INFO] 生成文件: dist/iflow_mcp_mcp_aktools-0.1.13-py3-none-any.whl
+[2025-11-19 15:04:47] [SUCCESS] 本地测试通过: 发现18个工具
+[2025-11-19 15:04:47] [INFO] 工具列表: search, stock_info, stock_prices, stock_news, stock_indicators_a, stock_indicators_hk, stock_indicators_us, get_current_time, stock_zt_pool_em, stock_zt_pool_strong_em, stock_lhb_ggtj_sina, stock_sector_fund_flow_rank, stock_news_global, okx_prices, okx_loan_ratios, okx_taker_volume, binance_ai_report, trading_suggest
